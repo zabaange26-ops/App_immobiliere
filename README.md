@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # mobile_app
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# App_immobiliere
+C est un projet de recherche de logement 
+>>>>>>> 3ea1073acc6751a40b8260e52e1b70032e90239b
